@@ -17,7 +17,6 @@ when USE_STATIC_ARENA {
 }
 
 main :: proc() {
-
 	{ 	// setup memory arena
 		when USE_STATIC_ARENA { 	// fixed buffer memory arena, exists in data segment
 			err := vmem.arena_init_buffer(&arena, arena_buf[:])
